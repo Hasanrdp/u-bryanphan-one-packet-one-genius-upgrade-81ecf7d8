@@ -20,6 +20,8 @@ def main():
         raise SystemExit("entry must be 1-180 characters")
     if TEXT.strip() != TEXT or not TEXT.strip():
         raise SystemExit("entry must not be blank or padded")
+    if "\n" in TEXT or TEXT.count(".") != 1:
+        raise SystemExit("entry must be exactly one sentence")
     if hashlib.sha256(data).hexdigest() != EXPECTED_SHA256:
         raise SystemExit("entry text does not match pinned sha256")
     if len(data) != EXPECTED_BYTES:

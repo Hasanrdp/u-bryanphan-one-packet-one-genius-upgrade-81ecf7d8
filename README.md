@@ -31,3 +31,14 @@ cat /output/entry.txt
 
 Deterministic: no network, no randomness, no clock. Two runs write
 byte-identical output.
+
+## How the line was chosen
+
+Six candidate upgrades were written for the same brief — butter mount,
+black garlic oil, toasting the dry noodle cake, blooming the seasoning,
+grated frozen butter, and cooking in half the water — plus the egg and
+chili-oil clichés as sparring partners. Each pair was judged twice (both
+orders) against the kit's own brief by a proxy of the house judge model.
+The clichés scored lowest, as the brief says they should; the butter
+mount led the field, and the "glossy gold" wording won its head-to-head
+against the plainer version, so it is the entry.
